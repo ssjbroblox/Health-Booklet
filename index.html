@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Health Booklet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="bookshelf">
+  <div class="book-scene">
+    <div class="book-shadow"></div>
+    <div class="book">
+      <div class="book-spine"></div>
+      <div class="book-ribbon book-ribbon-top"></div>
+      <div class="book-ribbon book-ribbon-bottom"></div>
+      <div class="pages" id="pagesContainer">
+
+        <!-- PAGE 0 — Front Cover -->
+        <div class="page page-cover" data-page="0">
+          <div class="page-inner">
+            <div class="cover-icon">🌿</div>
+            <div class="cover-title">The Health<br>Booklet</div>
+            <div class="cover-subtitle">YOUR GUIDE TO WELLNESS</div>
+            <div class="cover-divider"></div>
+            <div class="cover-quote">"The greatest wealth is health."<br>— Virgil</div>
+            <div class="cover-page-indicator">✦ OPEN ME ✦</div>
+          </div>
+          <span class="page-number">—</span>
+          <div class="flip-corner"></div>
+        </div>
+
+        <!-- PAGE 1 — Chapter 1: Nutrition -->
+        <div class="page" data-page="1">
+          <div class="page-inner">
+            <div class="chapter-number">Chapter One</div>
+            <div class="chapter-title">Nutrition &amp; Healthy Eating</div>
+            <div class="chapter-decoration"></div>
+            <div class="chapter-content">
+              <p>Good nutrition is the foundation of a healthy life. The food you eat directly affects your energy levels, mood, immune system, and long-term health outcomes.</p>
+              <p>A balanced diet rich in <span class="highlight">whole foods</span> — vegetables, fruits, lean proteins, whole grains, and healthy fats — provides the essential nutrients your body needs to thrive.</p>
+              <div class="tip-box">
+                <strong>🥗 The Plate Method:</strong> Fill half your plate with vegetables and fruits, a quarter with lean protein, and a quarter with whole grains. This simple visual guide makes balanced eating easy.
+              </div>
+              <ul class="bullet-list">
+                <li><strong>Eat the rainbow</strong> — Different colored produce provides different nutrients</li>
+                <li><strong>Prioritize fiber</strong> — Aim for 25-35g daily from whole foods</li>
+                <li><strong>Stay mindful</strong> of portion sizes and processed foods</li>
+                <li><strong>Include healthy fats</strong> — avocados, nuts, olive oil, fatty fish</li>
+              </ul>
+            </div>
+          </div>
+          <span class="page-number">1</span>
+          <div class="flip-corner"></div>
+        </div>
+
+        <!-- PAGE 2 — Chapter 2: Exercise -->
+        <div class="page" data-page="2">
+          <div class="page-inner">
+            <div class="chapter-number">Chapter Two</div>
+            <div class="chapter-title">Exercise &amp; Physical Activity</div>
+            <div class="chapter-decoration"></div>
+            <div class="chapter-content">
+              <p>Regular physical activity is one of the most important things you can do for your health. It strengthens your heart, improves mental clarity, boosts mood, and helps maintain a healthy weight.</p>
+              <p>The World Health Organization recommends at least <span class="highlight">150 minutes of moderate-intensity activity</span> or 75 minutes of vigorous activity per week.</p>
+              <div class="tip-box">
+                <strong>💪 Start Where You Are:</strong> Even 10-minute walks add up. Consistency matters more than intensity — find activities you genuinely enjoy.
+              </div>
+              <ul class="bullet-list">
+                <li><strong>Cardio</strong> — walking, running, cycling, swimming for heart health</li>
+                <li><strong>Strength</strong> — resistance training 2-3x/week for muscle &amp; bone health</li>
+                <li><strong>Flexibility</strong> — stretching or yoga to improve mobility and prevent injury</li>
+                <li><strong>Balance</strong> — tai chi, pilates, or simple balance exercises</li>
+              </ul>
+            </div>
+          </div>
+          <span class="page-number">2</span>
+          <div class="flip-corner"></div>
+        </div>
+
+        <!-- PAGE 3 — Chapter 3: Sleep -->
+        <div class="page" data-page="3">
+          <div class="page-inner">
+            <div class="chapter-number">Chapter Three</div>
+            <div class="chapter-title">Sleep &amp; Restorative Rest</div>
+            <div class="chapter-decoration"></div>
+            <div class="chapter-content">
+              <p>Sleep is not a luxury — it is essential for physical and mental health. During sleep, your body repairs tissues, consolidates memories, and regulates hormones that control appetite, stress, and immune function.</p>
+              <p>Most adults need <span class="highlight">7-9 hours of quality sleep</span> per night. Yet modern life often makes restful sleep challenging.</p>
+              <div class="tip-box">
+                <strong>🌙 Create a Sleep Sanctuary:</strong> Keep your bedroom cool (18-20°C), dark, and quiet. Avoid screens 60 minutes before bed — the blue light suppresses melatonin production.
+              </div>
+              <ul class="bullet-list">
+                <li><strong>Maintain a consistent</strong> sleep-wake schedule, even on weekends</li>
+                <li><strong>Limit caffeine</strong> after 2 PM and avoid heavy meals before bed</li>
+                <li><strong>Wind down</strong> with reading, gentle stretching, or meditation</li>
+                <li><strong>Get morning sunlight</strong> to regulate your circadian rhythm</li>
+              </ul>
+            </div>
+          </div>
+          <span class="page-number">3</span>
+          <div class="flip-corner"></div>
+        </div>
+
+        <!-- PAGE 4 — Chapter 4: Mental Health -->
+        <div class="page" data-page="4">
+          <div class="page-inner">
+            <div class="chapter-number">Chapter Four</div>
+            <div class="chapter-title">Mental Health &amp; Wellbeing</div>
+            <div class="chapter-decoration"></div>
+            <div class="chapter-content">
+              <p>Mental health is an integral part of overall health. It affects how we think, feel, and act — and influences how we handle stress, relate to others, and make choices.</p>
+              <p>Prioritizing mental wellbeing is just as important as physical health. <span class="highlight">Small daily practices</span> can make a significant difference.</p>
+              <div class="tip-box">
+                <strong>🧠 The 5-Minute Reset:</strong> When overwhelmed, pause. Take 5 slow, deep breaths (inhale for 4 counts, hold for 4, exhale for 6). This activates the parasympathetic nervous system and calms the stress response.
+              </div>
+              <ul class="bullet-list">
+                <li><strong>Practice gratitude</strong> — write down 3 things you're grateful for each day</li>
+                <li><strong>Stay connected</strong> — nurture relationships with friends and family</li>
+                <li><strong>Set boundaries</strong> around work, social media, and commitments</li>
+                <li><strong>Seek professional help</strong> when needed — therapy is a sign of strength</li>
+              </ul>
+            </div>
+          </div>
+          <span class="page-number">4</span>
+          <div class="flip-corner"></div>
+        </div>
+
+        <!-- PAGE 5 — Chapter 5: Hydration -->
+        <div class="page" data-page="5">
+          <div class="page-inner">
+            <div class="chapter-number">Chapter Five</div>
+            <div class="chapter-title">Hydration &amp; Your Body</div>
+            <div class="chapter-decoration"></div>
+            <div class="chapter-content">
+              <p>Water is vital to every cell in your body. It regulates temperature, lubricates joints, transports nutrients, and helps flush waste. Even mild dehydration can cause fatigue, headaches, and reduced concentration.</p>
+              <p>A general guideline is to drink <span class="highlight">8-10 cups (2-2.5 liters)</span> of water daily, though needs vary based on activity level, climate, and body size.</p>
+              <div class="tip-box">
+                <strong>💧 Check Your Hydration:</strong> A simple test — if your urine is pale yellow or clear, you're well hydrated. Dark yellow or amber means you need more water.
+              </div>
+              <ul class="bullet-list">
+                <li><strong>Start your day</strong> with a glass of water first thing in the morning</li>
+                <li><strong>Carry a reusable</strong> water bottle as a visual reminder</li>
+                <li><strong>Eat water-rich foods</strong> — cucumber, watermelon, oranges, zucchini</li>
+                <li><strong>Drink before, during, and after</strong> exercise to replace fluids lost through sweat</li>
+              </ul>
+            </div>
+          </div>
+          <span class="page-number">5</span>
+          <div class="flip-corner"></div>
+        </div>
+
+        <!-- PAGE 6 — Chapter 6: Prevention -->
+        <div class="page" data-page="6">
+          <div class="page-inner">
+            <div class="chapter-number">Chapter Six</div>
+            <div class="chapter-title">Preventive Care &amp; Checkups</div>
+            <div class="chapter-decoration"></div>
+            <div class="chapter-content">
+              <p>Preventive healthcare is about taking proactive steps to maintain your health and catch potential issues early. Regular checkups and screenings are essential — even when you feel fine.</p>
+              <p>Many serious conditions are <span class="highlight">highly treatable when detected early</span>. Prevention is always better (and often less expensive) than treatment.</p>
+              <div class="tip-box">
+                <strong>📅 Your Health Calendar:</strong> Schedule annual physical exams, dental cleanings twice a year, and age-appropriate screenings (blood pressure, cholesterol, vision, hearing, etc.).
+              </div>
+              <ul class="bullet-list">
+                <li><strong>Know your numbers</strong> — blood pressure, cholesterol, blood sugar, BMI</li>
+                <li><strong>Stay up to date</strong> with recommended vaccinations and boosters</li>
+                <li><strong>Perform regular self-exams</strong> and report any changes to your doctor</li>
+                <li><strong>Listen to your body</strong> — unusual symptoms deserve attention</li>
+              </ul>
+            </div>
+          </div>
+          <span class="page-number">6</span>
+          <div class="flip-corner"></div>
+        </div>
+
+        <!-- PAGE 7 — Back Cover -->
+        <div class="page page-backcover" data-page="7">
+          <div class="page-inner">
+            <div style="margin-bottom: 24px; font-size: 44px;">🌱</div>
+            <div style="font-size: 24px; font-weight: 700; letter-spacing: 2px; margin-bottom: 8px;">Small Steps, Big Impact</div>
+            <div style="width: 50px; height: 2px; background: rgba(245,239,224,0.25); margin: 16px auto;"></div>
+            <div style="font-size: 14px; line-height: 1.9; opacity: 0.8; max-width: 75%; margin: 0 auto;">
+              Health is not about perfection.<br>
+              It's about making <em>consistent, small choices</em><br>
+              that add up over time.
+            </div>
+            <div style="width: 50px; height: 2px; background: rgba(245,239,224,0.25); margin: 24px auto;"></div>
+            <div style="font-size: 13px; opacity: 0.55; letter-spacing: 1px; font-style: italic;">
+              Be kind to your body.<br>
+              It's the only place you have to live.
+            </div>
+            <div style="margin-top: 32px; font-size: 12px; opacity: 0.35; letter-spacing: 3px;">✦ THE END ✦</div>
+          </div>
+          <span class="page-number">—</span>
+        </div>
+
+      </div><!-- /pages -->
+    </div><!-- /book -->
+  </div><!-- /book-scene -->
+</div><!-- /bookshelf -->
+
+<!-- Navigation -->
+<div class="nav-container">
+  <button class="nav-btn" id="prevBtn" aria-label="Previous page">◀</button>
+  <span class="page-label" id="pageLabel">1 / 8</span>
+  <div class="page-dots" id="pageDots"></div>
+  <button class="nav-btn" id="nextBtn" aria-label="Next page">▶</button>
+</div>
+
+<div class="keyboard-hint">
+  <kbd>←</kbd> <kbd>→</kbd> or click page corners to turn pages
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
